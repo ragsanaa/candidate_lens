@@ -1,0 +1,5 @@
+{
+  "name": "Candidate Lens — AI CV Analyzer",
+  "description": "An AI-powered resume optimization tool that helps candidates match their CVs with job descriptions. Paste your CV and a job description to get a fit score, skill analysis, and actionable recommendations for improvement.",
+  "requestFramePermissions": []
+}
